@@ -1,0 +1,30 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: teach-simple-react
+  labels:
+    app: teach-simple-react
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: teach-simple-react
+  template:
+    metadata:
+      labels:
+        app: teach-simple-react
+    spec:
+      containers:
+        - name: teach-simple-react
+          image: kavinkumarbaskar/teach-simple-react:9d001e6e
+          ports:
+            - containerPort: 80
+          resources:
+            requests:
+              cpu: "100m"
+              memory: "128Mi"
+            limits:
+              cpu: "250m"
+              memory: "256Mi"
+
+ 

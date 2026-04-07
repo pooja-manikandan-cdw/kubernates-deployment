@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: teach-simple-react
+  labels:
+    app: teach-simple-react
+spec:
+  type: LoadBalancer
+  selector:
+    app: teach-simple-react
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 80
+
+ 

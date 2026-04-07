@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: teach-simple-react
-          image: pooja17122/teach-simple-react:2db6611d
+          image: pooja17122/teach-simple-react:4d6cc624
           ports:
             - containerPort: 80
           resources:
